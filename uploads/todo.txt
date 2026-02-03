@@ -1,0 +1,23 @@
+
+TODO - Sistem Management Parohial
+Fișiere de creat:
+config.php - Configurare conexiune baza de date
+index.php - Pagina de login
+logout.php - Logout
+includes/auth.php - Verificare autentificare și permisiuni
+includes/header.php - Header comun
+includes/footer.php - Footer comun
+dashboard.php - Dashboard principal cu roluri
+pages/parohii.php - Gestionare parohii
+Funcționalități:
+Sistem de autentificare pe roluri (admin, protopop, paroh, cimitir)
+Dashboard personalizat pentru fiecare rol
+Interfețe CRUD pentru toate entitățile
+Design responsive cu Bootstrap
+Tabele interactive cu DataTables
+Permisiuni bazate pe roluri
+Roluri și permisiuni:
+Admin: Acces complet la toate datele
+Protopop: Gestionează parohiile din protopopiatul său
+Paroh: Gestionează doar parohia sa (biserici, cimitire, inventar, clădiri, personal)
+Cimitir: Gestionează doar locurile din cimitir și taxele

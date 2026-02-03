@@ -1,0 +1,53 @@
+Project Summary
+The project is a web-based management system designed for parish administration. It allows users with different roles (admin, protopop, paroh, and cimitir) to manage various entities such as parishes, personnel, inventory, and cemetery records. The application utilizes PHP for backend logic, Bootstrap for responsive design, and DataTables for enhanced data presentation and interaction.
+
+Project Module Description
+The system includes the following functional modules:
+
+Authentication and Configuration: Handles user login, role-based access, and database connection.
+Dashboard: Provides role-specific statistics and quick access to various functionalities.
+Parish Management: Allows CRUD operations for managing parishes.
+Personnel Management: Manages employee records within the parishes.
+Inventory Management: Keeps track of church assets and their details.
+Cemetery Management: Manages cemetery records, including plots and fees.
+Directory Tree
+.
+├── config.php              # Database connection configuration
+├── dashboard.php           # Main dashboard for user roles
+├── includes                # Contains reusable components
+│   ├── auth.php           # Authentication functions
+│   ├── footer.php         # Footer component
+│   └── header.php         # Header component
+├── index.php              # Login page
+├── logout.php             # Logout functionality
+├── pages                  # Contains various management pages
+│   ├── inventar.php       # Inventory management page
+│   ├── parohii.php        # Parish management page
+│   └── personal.php       # Personnel management page
+└── todo.md                # Project TODO list
+File Description Inventory
+config.php: Contains database connection settings and utility functions.
+dashboard.php: Displays the dashboard with statistics based on user roles.
+includes/auth.php: Implements authentication and authorization logic.
+includes/footer.php: Contains the footer layout for all pages.
+includes/header.php: Provides the header layout with navigation based on user roles.
+index.php: The login page for users to authenticate.
+logout.php: Handles user logout and session destruction.
+pages/inventar.php: Manages inventory records and CRUD operations.
+pages/parohii.php: Manages parishes with CRUD functionalities.
+pages/personal.php: Manages personnel records with CRUD functionalities.
+todo.md: Lists tasks and features to be implemented.
+Technology Stack
+Backend: PHP
+Frontend: Bootstrap, jQuery
+Database: MySQL
+Libraries: DataTables for data handling, SweetAlert2 for alerts
+Usage
+Install Dependencies: Ensure PHP and MySQL are installed on your server.
+Configure Database: Edit config.php to set your database credentials.
+Import Database Structure: Use the provided SQL file to set up the database.
+Run the Application: Access index.php to log in and start using the system.
+Demo Accounts:
+Admin: admin / admin
+Protopop: Bacau / bacau
+Paroh: izvoare.bacau / izvoare
